@@ -1,0 +1,4 @@
+* text=auto
+
+# Saved pages from solicitors.com used by the parser tests. Keep them byte-for-byte.
+tests/**/Fixtures/*.html -text

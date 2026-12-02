@@ -1,0 +1,25 @@
+@api = http://localhost:5159/api
+
+### Start a scan (202 Accepted, or 409 if one is already running)
+POST {{api}}/scans
+
+### The latest scan, running or finished
+GET {{api}}/scans/latest
+
+### The report
+GET {{api}}/report
+
+### Search solicitors
+GET {{api}}/solicitors?search=leeds&minRating=4&sort=Rating&page=1&pageSize=25
+
+### Export the same search as CSV
+GET {{api}}/solicitors/export?search=leeds&minRating=4
+
+### List locations
+GET {{api}}/locations
+
+### Add a location
+POST {{api}}/locations
+Content-Type: application/json
+
+{ "name": "York" }

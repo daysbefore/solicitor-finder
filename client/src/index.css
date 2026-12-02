@@ -1,0 +1,214 @@
+/* Layout only. Colours, type and components come from the Carbon design system,
+   so everything here uses Carbon's own variables (--cds-*). */
+
+.shell {
+  min-height: 100vh;
+  padding-top: 3rem; /* Carbon's header is fixed and 3rem tall */
+}
+
+.tab-bar {
+  padding: 0 2rem;
+  background: var(--cds-layer-01);
+  border-bottom: 1px solid var(--cds-border-subtle-01);
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 96rem;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.narrow {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 48rem;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+@media (max-width: 66rem) {
+  .columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Header */
+
+.header-note {
+  color: var(--cds-text-secondary);
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+
+.header-error {
+  color: var(--cds-text-error);
+}
+
+.header-scan {
+  display: flex;
+  align-items: center;
+  margin-right: 1rem;
+}
+
+/* Report */
+
+.figures {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1px;
+  margin: 0;
+  background: var(--cds-border-subtle-01);
+}
+
+.figures dt {
+  color: var(--cds-text-secondary);
+  font-size: 0.875rem;
+}
+
+.figures dd {
+  margin: 0;
+  font-size: 2.625rem;
+  font-weight: 300;
+  line-height: 1.2;
+}
+
+.figure-unit {
+  color: var(--cds-text-secondary);
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
+.bar-column {
+  width: 35%;
+}
+
+.bar-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.bar-cell > :last-child {
+  flex: 1;
+}
+
+.bar-value {
+  min-width: 2.5rem;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.firm-cell {
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem 0;
+}
+
+/* Solicitors */
+
+.filters {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.filters-search {
+  flex: 1;
+  min-width: 16rem;
+}
+
+.filters-checkbox {
+  padding-bottom: 0.5rem;
+}
+
+.firm-tags {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  padding-top: 0.5rem;
+}
+
+.firm-tags:last-child {
+  padding-bottom: 0.5rem;
+}
+
+.firm-tags + a {
+  margin-bottom: 0.5rem;
+}
+
+.is-loading {
+  opacity: 0.6;
+}
+
+/* Locations */
+
+.add-form {
+  display: flex;
+  align-items: flex-end;
+  gap: 1rem;
+}
+
+
+/* Shared */
+
+.wide-notification {
+  max-inline-size: none;
+}
+
+.table-note {
+  padding: 1rem;
+  background: var(--cds-layer-01);
+  color: var(--cds-text-secondary);
+}
+
+.message-error {
+  color: var(--cds-text-error);
+}
+
+.empty {
+  padding: 4rem 1rem;
+  text-align: center;
+  color: var(--cds-text-secondary);
+}
+
+.empty h2 {
+  margin-bottom: 0.5rem;
+  color: var(--cds-text-primary);
+}
+
+.muted {
+  color: var(--cds-text-secondary);
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Carbon form items stretch by default; keep the dropdowns compact so the search box gets the space. */
+.filters > .cds--form-item {
+  flex: 0 0 13rem;
+}
+
+.cds--data-table td.cell-action {
+  text-align: right;
+}
